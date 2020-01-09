@@ -1,4 +1,5 @@
 Group element is used to glue sql rows together
+
 Reserved elements: group, attributes, header,  metadata
 
 
